@@ -10,7 +10,7 @@ const model = new ChatOpenRouter({
 const planResponse = await model.invoke(
     `You are a soccer geek. 
      Produce a JSON array of 3-5 major categories of soccer rules
-     Example of these soccer rules include Offsides, Ball Going out of Bounds, why each half has extra time, red vs. yellow cards, how scoring works...
+     Example of these soccer rules include Offsides, Ball Going out of Bounds, difference between freekick and penalties (when is either one awarded), when do player recieve a yellow vs red card...
      Respond ONLY with valid JSON, no explanation.
      Example format:
      ["Scoring", "Fouls", ...]`
